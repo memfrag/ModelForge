@@ -691,7 +691,7 @@
 			repositoryURL = "https://github.com/sparkle-project/Sparkle";
 			requirement = {
 				kind = exactVersion;
-				version = 2.9.1;
+				version = 2.10.1;
 			};
 		};
 		DD1B6BCC38542D84DC67AA6C /* XCRemoteSwiftPackageReference "BinaryDataKit" */ = {

@@ -18,7 +18,7 @@ set -euo pipefail
 SCHEME="ModelForge (Release)"
 APP_NAME="ModelForge"
 KEYCHAIN_PROFILE="notary"
-SPARKLE_VERSION="2.9.1"
+SPARKLE_VERSION="2.10.1"
 GITHUB_REPO="memfrag/ModelForge"
 
 # --- Paths ---
